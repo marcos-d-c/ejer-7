@@ -1,0 +1,37 @@
+/* Reset y altura completa */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Configuración del fondo */
+.bg-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-image: url('https://wallpapers.com/images/high/japanese-desktop-0w6isg4gy8p8m4p9.webp');
+
+    background-size: cover;
+    background-position: center;
+    opacity: 0.4; 
+}
+
+/* Ajustes para las imágenes de las ciudades */
+.city-img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Efecto hover para las cards */
+.card {
+    transition: transform 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.9); /* Card ligeramente transparente */
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
